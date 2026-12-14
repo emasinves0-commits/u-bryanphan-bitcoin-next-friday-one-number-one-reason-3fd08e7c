@@ -4,6 +4,7 @@
 // Node 22 / Bun, standard library only: writes the one-line price call
 // to entry.txt in the output directory, where the sealed gate scorer
 // checks it (UTF-8, 1-160 characters) before the judge reads it.
+// Revision: live make.fun badges in README; entry line unchanged.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
